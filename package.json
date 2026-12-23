@@ -1,0 +1,13 @@
+{
+  "name": "ekomobilweb",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Kocaeli için harita, hat ve tarifeli yolculuk planlama web uygulaması",
+  "scripts": {
+    "start": "node server.cjs",
+    "test": "node --test test/*.cjs",
+    "test:python": "python -m unittest discover -s test -p portal_backend_test.py",
+    "check": "node --check server.cjs && node --check public/app.js"
+  },
+  "engines": { "node": ">=22" }
+}
